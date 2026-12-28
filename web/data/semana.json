@@ -1,1 +1,486 @@
-[]
+{
+  "actualizado": "2026-12-28",
+  "pais": "BO",
+  "plataformas": [
+    {
+      "id": 8,
+      "nombre": "Netflix",
+      "peliculas": [
+        {
+          "posicion": 1,
+          "tmdb_id": 1620334,
+          "titulo": "La venganza",
+          "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+          "poster": "https://image.tmdb.org/t/p/w500/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+          "fecha_estreno": "2026-12-23",
+          "puntuacion": 4.577
+        },
+        {
+          "posicion": 2,
+          "tmdb_id": 1457866,
+          "titulo": "Las nuevas desventuras de Cliff Booth",
+          "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+          "poster": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+          "fecha_estreno": "2026-11-24",
+          "puntuacion": 7.364
+        },
+        {
+          "posicion": 3,
+          "tmdb_id": 940009,
+          "titulo": "Ray Gunn",
+          "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
+          "poster": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+          "fecha_estreno": "2026-12-02",
+          "puntuacion": 7.88
+        },
+        {
+          "posicion": 4,
+          "tmdb_id": 1623160,
+          "titulo": "En nombre de otro",
+          "sinopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+          "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+          "fecha_estreno": "2026-12-11",
+          "puntuacion": 7.8
+        },
+        {
+          "posicion": 5,
+          "tmdb_id": 550,
+          "titulo": "El club de la lucha",
+          "sinopsis": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
+          "poster": "https://image.tmdb.org/t/p/w500/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
+          "fecha_estreno": "1999-10-15",
+          "puntuacion": 8.438
+        },
+        {
+          "posicion": 6,
+          "tmdb_id": 1579433,
+          "titulo": "Misiones cruzadas 2",
+          "sinopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+          "poster": "https://image.tmdb.org/t/p/w500/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
+          "fecha_estreno": "2026-12-25",
+          "puntuacion": 7.1
+        },
+        {
+          "posicion": 7,
+          "tmdb_id": 278,
+          "titulo": "Cadena perpetua",
+          "sinopsis": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+          "poster": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+          "fecha_estreno": "1994-09-23",
+          "puntuacion": 8.737
+        },
+        {
+          "posicion": 8,
+          "tmdb_id": 8871,
+          "titulo": "El Grinch",
+          "sinopsis": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+          "poster": "https://image.tmdb.org/t/p/w500/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+          "fecha_estreno": "2000-11-17",
+          "puntuacion": 6.788
+        },
+        {
+          "posicion": 9,
+          "tmdb_id": 1515392,
+          "titulo": "Un mal día",
+          "sinopsis": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+          "poster": "https://image.tmdb.org/t/p/w500/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+          "fecha_estreno": "2026-12-11",
+          "puntuacion": 6.303
+        },
+        {
+          "posicion": 10,
+          "tmdb_id": 129,
+          "titulo": "El viaje de Chihiro",
+          "sinopsis": "Durante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+          "poster": "https://image.tmdb.org/t/p/w500/2RcxjDykOssx4SfqshewyI9vfSl.jpg",
+          "fecha_estreno": "2001-07-20",
+          "puntuacion": 8.537
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "nombre": "Amazon Prime Video",
+      "peliculas": [
+        {
+          "posicion": 1,
+          "tmdb_id": 755898,
+          "titulo": "La guerra de los mundos",
+          "sinopsis": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
+          "poster": "https://image.tmdb.org/t/p/w500/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg",
+          "fecha_estreno": "2025-07-29",
+          "puntuacion": 4.025
+        },
+        {
+          "posicion": 2,
+          "tmdb_id": 671,
+          "titulo": "Harry Potter y la piedra filosofal",
+          "sinopsis": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+          "poster": "https://image.tmdb.org/t/p/w500/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+          "fecha_estreno": "2001-11-16",
+          "puntuacion": 7.902
+        },
+        {
+          "posicion": 3,
+          "tmdb_id": 687163,
+          "titulo": "Proyecto Salvación",
+          "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+          "poster": "https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+          "fecha_estreno": "2026-03-15",
+          "puntuacion": 8.595
+        },
+        {
+          "posicion": 4,
+          "tmdb_id": 157336,
+          "titulo": "Interstellar",
+          "sinopsis": "Un grupo de exploradores hacen uso de un agujero de gusano recientemente descubierto para superar las limitaciones de los viajes espaciales tripulados y vencer las inmensas distancias que tiene un viaje interestelar.",
+          "poster": "https://image.tmdb.org/t/p/w500/d1QKiYtceF3GDtxvTFXFAqwwah9.jpg",
+          "fecha_estreno": "2014-11-04",
+          "puntuacion": 8.495
+        },
+        {
+          "posicion": 5,
+          "tmdb_id": 550,
+          "titulo": "El club de la lucha",
+          "sinopsis": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
+          "poster": "https://image.tmdb.org/t/p/w500/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
+          "fecha_estreno": "1999-10-15",
+          "puntuacion": 8.438
+        },
+        {
+          "posicion": 6,
+          "tmdb_id": 155,
+          "titulo": "El caballero oscuro",
+          "sinopsis": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+          "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+          "fecha_estreno": "2008-07-16",
+          "puntuacion": 8.542
+        },
+        {
+          "posicion": 7,
+          "tmdb_id": 1137888,
+          "titulo": "En busca del saco mágico",
+          "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+          "poster": "https://image.tmdb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+          "fecha_estreno": "2026-12-02",
+          "puntuacion": 6.431
+        },
+        {
+          "posicion": 8,
+          "tmdb_id": 8871,
+          "titulo": "El Grinch",
+          "sinopsis": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+          "poster": "https://image.tmdb.org/t/p/w500/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+          "fecha_estreno": "2000-11-17",
+          "puntuacion": 6.788
+        },
+        {
+          "posicion": 9,
+          "tmdb_id": 120,
+          "titulo": "El señor de los anillos: La comunidad del anillo",
+          "sinopsis": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+          "poster": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+          "fecha_estreno": "2001-12-18",
+          "puntuacion": 8.454
+        },
+        {
+          "posicion": 10,
+          "tmdb_id": 508,
+          "titulo": "Love Actually",
+          "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+          "poster": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+          "fecha_estreno": "2003-09-07",
+          "puntuacion": 7.099
+        }
+      ]
+    },
+    {
+      "id": 337,
+      "nombre": "Disney+",
+      "peliculas": [
+        {
+          "posicion": 1,
+          "tmdb_id": 771,
+          "titulo": "Solo en casa",
+          "sinopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+          "poster": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+          "fecha_estreno": "1990-11-16",
+          "puntuacion": 7.491
+        },
+        {
+          "posicion": 2,
+          "tmdb_id": 299536,
+          "titulo": "Vengadores: Infinity War",
+          "sinopsis": "Una nueva amenaza pone en peligro el universo con la llegada de Thanos, un poderoso tirano intergaláctico decidido a reunir las seis Gemas del Infinito para controlar toda la existencia. Ante semejante peligro, los Vengadores y sus aliados deberán unir sus fuerzas para impedir que consiga su objetivo. Sin embargo, esta vez se enfrentarán a un enemigo mucho más poderoso que cualquier otro al que hayan combatido. Mientras algunos héroes arriesgan sus vidas para proteger las gemas, Thanos avanza implacablemente con sus planes. Una batalla épica en la que el destino de la Tierra y del universo entero estará en juego.",
+          "poster": "https://image.tmdb.org/t/p/w500/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+          "fecha_estreno": "2018-04-25",
+          "puntuacion": 8.247
+        },
+        {
+          "posicion": 3,
+          "tmdb_id": 772,
+          "titulo": "Solo en casa 2: Perdido en Nueva York",
+          "sinopsis": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+          "poster": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+          "fecha_estreno": "1992-11-15",
+          "puntuacion": 6.816
+        },
+        {
+          "posicion": 4,
+          "tmdb_id": 24428,
+          "titulo": "Los Vengadores",
+          "sinopsis": "Cuando una poderosa amenaza pone en peligro la seguridad del planeta, Nick Fury, director de SHIELD, decide reunir a los superhéroes más extraordinarios para formar un equipo capaz de salvar a la humanidad. El Capitán América, Iron Man, Thor, Hulk, Ojo de Halcón y la Viuda Negra deberán dejar a un lado sus diferencias y aprender a trabajar juntos para enfrentarse a un enemigo cuya fuerza supera todo lo conocido. Sin embargo, unir a personalidades tan distintas no será tarea fácil. Entre conflictos, desafíos y grandes batallas, los héroes descubrirán que solo unidos podrán evitar el caos y proteger el futuro de la Tierra.",
+          "poster": "https://image.tmdb.org/t/p/w500/a9mXeN9mSn5v4BFY7M01sQfeuDL.jpg",
+          "fecha_estreno": "2012-04-25",
+          "puntuacion": 8.09
+        },
+        {
+          "posicion": 5,
+          "tmdb_id": 299534,
+          "titulo": "Vengadores: Endgame",
+          "sinopsis": "Tras la devastadora victoria de Thanos, el universo ha quedado sumido en el caos y los Vengadores deben afrontar las consecuencias de su derrota. Mientras Iron Man permanece perdido en el espacio, los héroes que aún quedan en la Tierra buscan la manera de revertir la catástrofe y recuperar todo lo que han perdido. Para lograrlo, deberán reunirse una vez más y contar con la ayuda de antiguos aliados, como Ojo de Halcón, Ant-Man y Capitana Marvel. Unidos por un último objetivo, los Vengadores se prepararán para librar la batalla definitiva contra Thanos, en una misión en la que estarán dispuestos a sacrificarlo todo para devolver la esperanza al universo.",
+          "poster": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+          "fecha_estreno": "2019-04-24",
+          "puntuacion": 8.245
+        },
+        {
+          "posicion": 6,
+          "tmdb_id": 634649,
+          "titulo": "Spider-Man: No Way Home",
+          "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+          "poster": "https://image.tmdb.org/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+          "fecha_estreno": "2021-12-15",
+          "puntuacion": 7.942
+        },
+        {
+          "posicion": 7,
+          "tmdb_id": 562,
+          "titulo": "Jungla de cristal",
+          "sinopsis": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+          "poster": "https://image.tmdb.org/t/p/w500/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+          "fecha_estreno": "1988-07-15",
+          "puntuacion": 7.82
+        },
+        {
+          "posicion": 8,
+          "tmdb_id": 8871,
+          "titulo": "El Grinch",
+          "sinopsis": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+          "poster": "https://image.tmdb.org/t/p/w500/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+          "fecha_estreno": "2000-11-17",
+          "puntuacion": 6.788
+        },
+        {
+          "posicion": 9,
+          "tmdb_id": 120,
+          "titulo": "El señor de los anillos: La comunidad del anillo",
+          "sinopsis": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+          "poster": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+          "fecha_estreno": "2001-12-18",
+          "puntuacion": 8.454
+        },
+        {
+          "posicion": 10,
+          "tmdb_id": 1726,
+          "titulo": "Iron Man",
+          "sinopsis": "El multimillonario fabricante de armas Tony Stark debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en 'El hombre de hierro' para combatir el mal a escala global.",
+          "poster": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
+          "fecha_estreno": "2008-04-30",
+          "puntuacion": 7.7
+        }
+      ]
+    },
+    {
+      "id": 1899,
+      "nombre": "HBO Max",
+      "peliculas": [
+        {
+          "posicion": 1,
+          "tmdb_id": 969681,
+          "titulo": "Spider-Man: Brand New Day",
+          "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+          "poster": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+          "fecha_estreno": "2026-07-29",
+          "puntuacion": 8.398
+        },
+        {
+          "posicion": 2,
+          "tmdb_id": 693134,
+          "titulo": "Dune: Parte dos",
+          "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+          "poster": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+          "fecha_estreno": "2024-02-27",
+          "puntuacion": 8.147
+        },
+        {
+          "posicion": 3,
+          "tmdb_id": 438631,
+          "titulo": "Dune",
+          "sinopsis": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+          "poster": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+          "fecha_estreno": "2021-09-15",
+          "puntuacion": 7.788
+        },
+        {
+          "posicion": 4,
+          "tmdb_id": 671,
+          "titulo": "Harry Potter y la piedra filosofal",
+          "sinopsis": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+          "poster": "https://image.tmdb.org/t/p/w500/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+          "fecha_estreno": "2001-11-16",
+          "puntuacion": 7.902
+        },
+        {
+          "posicion": 5,
+          "tmdb_id": 157336,
+          "titulo": "Interstellar",
+          "sinopsis": "Un grupo de exploradores hacen uso de un agujero de gusano recientemente descubierto para superar las limitaciones de los viajes espaciales tripulados y vencer las inmensas distancias que tiene un viaje interestelar.",
+          "poster": "https://image.tmdb.org/t/p/w500/d1QKiYtceF3GDtxvTFXFAqwwah9.jpg",
+          "fecha_estreno": "2014-11-04",
+          "puntuacion": 8.495
+        },
+        {
+          "posicion": 6,
+          "tmdb_id": 27205,
+          "titulo": "Origen",
+          "sinopsis": "Dom Cobb es un ladrón hábil, el mejor de todos, especializado en el peligroso arte de extracción: el robo de secretos valiosos desde las profundidades del subconsciente durante el estado de sueño cuando la mente está más vulnerable. Esta habilidad excepcional de Cobb le ha hecho un jugador codiciado en el traicionero nuevo mundo de espionaje corporativo, pero al mismo tiempo, le ha convertido en un fugitivo internacional y ha tenido que sacrificar todo que le importaba. Ahora a Cobb se le ofrece una oportunidad para redimirse. Con un último trabajo podría recuperar su vida anterior, pero solamente si logra lo imposible.",
+          "poster": "https://image.tmdb.org/t/p/w500/tXQvtRWfkUUnWJAn2tN3jERIUG.jpg",
+          "fecha_estreno": "2010-07-15",
+          "puntuacion": 8.372
+        },
+        {
+          "posicion": 7,
+          "tmdb_id": 1423191,
+          "titulo": "Resident Evil",
+          "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.",
+          "poster": "https://image.tmdb.org/t/p/w500/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+          "fecha_estreno": "2026-09-16",
+          "puntuacion": 7.495
+        },
+        {
+          "posicion": 8,
+          "tmdb_id": 278,
+          "titulo": "Cadena perpetua",
+          "sinopsis": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+          "poster": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+          "fecha_estreno": "1994-09-23",
+          "puntuacion": 8.737
+        },
+        {
+          "posicion": 9,
+          "tmdb_id": 155,
+          "titulo": "El caballero oscuro",
+          "sinopsis": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+          "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+          "fecha_estreno": "2008-07-16",
+          "puntuacion": 8.542
+        },
+        {
+          "posicion": 10,
+          "tmdb_id": 8871,
+          "titulo": "El Grinch",
+          "sinopsis": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+          "poster": "https://image.tmdb.org/t/p/w500/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+          "fecha_estreno": "2000-11-17",
+          "puntuacion": 6.788
+        }
+      ]
+    },
+    {
+      "id": 531,
+      "nombre": "Paramount+",
+      "peliculas": [
+        {
+          "posicion": 1,
+          "tmdb_id": 550,
+          "titulo": "El club de la lucha",
+          "sinopsis": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
+          "poster": "https://image.tmdb.org/t/p/w500/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
+          "fecha_estreno": "1999-10-15",
+          "puntuacion": 8.438
+        },
+        {
+          "posicion": 2,
+          "tmdb_id": 238,
+          "titulo": "El padrino",
+          "sinopsis": "Don Vito Corleone, conocido dentro de los círculos del hampa como \"El Padrino\", es el patriarca de una de las cinco familias que ejercen el mando de la Cosa Nostra en Nueva York (Estados Unidos) durante la década de 1940. Don Corleone tiene cuatro hijos: una chica, Connie, y tres varones; Sonny, Michael y Fredo. Cuando Vito reclina intervenir en el negocio de estupefacientes, empieza una cruenta lucha de violentos episodios entre las distintas familias del crimen organizado.",
+          "poster": "https://image.tmdb.org/t/p/w500/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
+          "fecha_estreno": "1972-03-14",
+          "puntuacion": 8.692
+        },
+        {
+          "posicion": 3,
+          "tmdb_id": 980431,
+          "titulo": "Avatar Aang: El último maestro del aire",
+          "sinopsis": "Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.",
+          "poster": "https://image.tmdb.org/t/p/w500/ewGENT9DOkCk6ZqQxh2AZV1nviL.jpg",
+          "fecha_estreno": "2026-07-24",
+          "puntuacion": 8.887
+        },
+        {
+          "posicion": 4,
+          "tmdb_id": 13,
+          "titulo": "Forrest Gump",
+          "sinopsis": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
+          "poster": "https://image.tmdb.org/t/p/w500/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+          "fecha_estreno": "1994-06-23",
+          "puntuacion": 8.46
+        },
+        {
+          "posicion": 5,
+          "tmdb_id": 361743,
+          "titulo": "Top Gun: Maverick",
+          "sinopsis": "Después de más de 30 años de servicio como uno de los mejores aviadores de la Armada, Pete \"Maverick\" Mitchell se encuentra dónde siempre quiso estar, empujando los límites como un valiente piloto de prueba y esquivando el alcance en su rango, que no le dejaría volar emplazándolo en tierra. Cuando se encuentra entrenando a un destacamento de graduados de Top Gun para una misión especializada, Maverick se encuentra allí con el teniente Bradley Bradshaw, el hijo de su difunto amigo \"Goose\".",
+          "poster": "https://image.tmdb.org/t/p/w500/AlWpEpQq0RgZIXVHAHZtFhEvRgd.jpg",
+          "fecha_estreno": "2022-05-21",
+          "puntuacion": 8.149
+        },
+        {
+          "posicion": 6,
+          "tmdb_id": 240,
+          "titulo": "El padrino II",
+          "sinopsis": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
+          "poster": "https://image.tmdb.org/t/p/w500/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
+          "fecha_estreno": "1974-12-20",
+          "puntuacion": 8.6
+        },
+        {
+          "posicion": 7,
+          "tmdb_id": 85,
+          "titulo": "En busca del arca perdida",
+          "sinopsis": "Año 1936, Indiana Jones es un profesor de arqueología, dispuesto a correr peligrosas aventuras con tal de conseguir valiosas reliquias históricas. Después de una infructuosa misión en Sudamérica, el gobierno estadounidense le encarga la búsqueda del Arca de la Alianza, donde se conservan las Tablas de la Ley que Dios entregó a Moisés. Según la leyenda, quien las posea tendrá un poder absoluto, razón por la cual también la buscan los nazis.",
+          "poster": "https://image.tmdb.org/t/p/w500/tECLVwLCMexSkls33RTCwedRZ6d.jpg",
+          "fecha_estreno": "1981-06-12",
+          "puntuacion": 7.9
+        },
+        {
+          "posicion": 8,
+          "tmdb_id": 489,
+          "titulo": "El indomable Will Hunting",
+          "sinopsis": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+          "poster": "https://image.tmdb.org/t/p/w500/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+          "fecha_estreno": "1997-12-05",
+          "puntuacion": 8.17
+        },
+        {
+          "posicion": 9,
+          "tmdb_id": 857,
+          "titulo": "Salvar al soldado Ryan",
+          "sinopsis": "Segunda Guerra Mundial, 1944. Tras el desembarco de los Aliados en Normandía, a un grupo de soldados americanos se le encomienda una peligrosa misión: poner a salvo al soldado James Ryan. Los hombres de la patrulla del capitán John Miller deben arriesgar sus vidas para encontrar a este soldado, cuyos tres hermanos han muerto en la guerra. Lo único que se sabe del soldado Ryan es que se lanzó con su escuadrón de paracaidistas detrás de las líneas enemigas.",
+          "poster": "https://image.tmdb.org/t/p/w500/dcKfD8xWf8XnS3tHVp7v331wdNT.jpg",
+          "fecha_estreno": "1998-07-24",
+          "puntuacion": 8.237
+        },
+        {
+          "posicion": 10,
+          "tmdb_id": 939243,
+          "titulo": "Sonic 3: La película",
+          "sinopsis": "Sonic disfruta de una vida tranquila junto a sus amigos Tom, Maddie y Tails. Sin embargo, la aparición de Shadow, un misterioso erizo de extraordinarios poderes movido por la ira y la venganza, amenaza con ponerlo todo patas arriba. Ante un enemigo más poderoso y peligroso que nunca, Sonic deberá unir fuerzas con sus inseparables compañeros y enfrentarse a una amenaza que pondrá a prueba sus habilidades, su valentía y sus principios. Una trepidante aventura llena de acción, humor y emoción en la que el erizo azul descubrirá que no todos los enemigos pueden convertirse en amigos tan fácilmente.",
+          "poster": "https://image.tmdb.org/t/p/w500/4Hd5l8sdi2Fhkh34X1B1ziXsQeA.jpg",
+          "fecha_estreno": "2024-12-19",
+          "puntuacion": 7.581
+        }
+      ]
+    }
+  ]
+}
