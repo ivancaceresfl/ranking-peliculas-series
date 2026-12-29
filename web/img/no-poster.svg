@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-labelledby="title description">
+  <title id="title">Póster no disponible</title>
+  <desc id="description">Ilustración decorativa que indica que falta el póster de la película.</desc>
+  <rect width="400" height="600" fill="#252936"/>
+  <rect x="114" y="188" width="172" height="224" rx="18" fill="#303646" stroke="#525b6d" stroke-width="4"/>
+  <path d="M152 345l38-43 27 29 24-25 34 39H152z" fill="#c9f36a" opacity=".8"/>
+  <circle cx="224" cy="250" r="15" fill="#c9f36a" opacity=".8"/>
+  <text x="200" y="458" fill="#c5c9d2" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Póster no disponible</text>
+</svg>

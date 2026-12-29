@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11131a">
+    <meta
+      name="description"
+      content="Ranking semanal de películas populares por plataforma en Bolivia."
+    >
+    <title>Películas de la semana | Bolivia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/componentes.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">Ranking semanal de <span>películas</span></h1>
+        <p class="intro-copy">
+          Explora lo que destaca esta semana en tus plataformas favoritas.
+        </p>
+      </section>
+
+      <section class="ranking-section" aria-labelledby="ranking-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SELECCIÓN DE LA SEMANA</p>
+            <h2 id="ranking-heading">Películas destacadas</h2>
+          </div>
+          <p class="updated-label">
+            Actualizado <time id="updated-date">—</time>
+          </p>
+        </div>
+
+        <div class="filter-row">
+          <label for="platform-filter">Plataforma</label>
+          <select id="platform-filter" disabled>
+            <option>Cargando plataformas...</option>
+          </select>
+          <p id="source-label" class="source-label" aria-live="polite"></p>
+        </div>
+
+        <p id="loading-state" class="state-message" role="status">
+          Cargando el ranking semanal...
+        </p>
+        <div id="error-state" class="state-message state-error" role="alert" hidden>
+          No se pudo cargar el ranking. Intenta actualizar la página.
+        </div>
+        <div id="empty-state" class="state-message" role="status" hidden>
+          No hay películas para mostrar en esta plataforma.
+        </div>
+        <div id="movie-grid" class="movie-grid" aria-live="polite" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="credits">
+        <div class="tmdb-credit">
+          <span id="tmdb-logo-fallback" class="tmdb-wordmark">TMDB</span>
+          <img
+            id="tmdb-logo"
+            class="tmdb-logo"
+            alt="The Movie Database (TMDB)"
+            hidden
+          >
+          <div class="tmdb-copy">
+            <p>Datos e imágenes proporcionados por TMDB.</p>
+            <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+            <p>
+              <a
+                href="https://www.themoviedb.org/about/logos-attribution"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Logo oficial y pautas de marca</a>
+            </p>
+          </div>
+        </div>
+        <p class="justwatch-credit">
+          Disponibilidad en streaming:
+          <a href="https://www.justwatch.com/bo" target="_blank" rel="noopener noreferrer">
+            JustWatch
+          </a>
+        </p>
+      </div>
+      <p class="footer-note">Hecho para encontrar tu próxima historia.</p>
+    </footer>
+  </body>
+</html>
