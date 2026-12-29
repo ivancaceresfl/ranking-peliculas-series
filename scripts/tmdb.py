@@ -1,4 +1,5 @@
 import json
+import unicodedata
 from http.client import HTTPException
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -134,6 +135,98 @@ def get_platform_movies(provider_id, api_key):
     if not isinstance(results, list):
         raise TMDBError("La respuesta de películas de TMDB no contiene una lista válida.")
     return [_movie_record(movie, index) for index, movie in enumerate(results[:10], 1)]
+
+
+def _normalized_title(title):
+    normalized = unicodedata.normalize("NFKC", title).casefold()
+    without_punctuation = "".join(
+        character
+        if not unicodedata.category(character).startswith("P")
+        else " "
+        for character in normalized
+    )
+    return " ".join(without_punctuation.split())
+
+
+def _search_movie_candidates(title, api_key):
+    payload = _request_json(
+        "/search/movie",
+        {"query": title, "language": "en-US", "page": 1},
+        api_key,
+    )
+    results = payload.get("results")
+    if not isinstance(results, list):
+        raise TMDBError("La respuesta de búsqueda de TMDB no contiene una lista válida.")
+
+    requested_title = _normalized_title(title)
+    exact_matches = {}
+    for candidate in results:
+        if not isinstance(candidate, dict) or not isinstance(candidate.get("id"), int):
+            continue
+        candidate_titles = (
+            candidate.get("title"),
+            candidate.get("original_title"),
+        )
+        if any(
+            isinstance(candidate_title, str)
+            and _normalized_title(candidate_title) == requested_title
+            for candidate_title in candidate_titles
+        ):
+            exact_matches[candidate["id"]] = candidate
+
+    return list(exact_matches.values())
+
+
+def _is_available_on_netflix_in_bolivia(movie_id, api_key):
+    payload = _request_json(
+        "/movie/{}/watch/providers".format(movie_id), {}, api_key
+    )
+    results = payload.get("results")
+    if not isinstance(results, dict):
+        raise TMDBError("La respuesta de disponibilidad de TMDB tiene formato inválido.")
+    bolivia = results.get("BO")
+    if not isinstance(bolivia, dict):
+        return False
+
+    for availability_type in ("flatrate", "free", "ads", "rent", "buy"):
+        providers = bolivia.get(availability_type, [])
+        if isinstance(providers, list) and any(
+            isinstance(provider, dict) and provider.get("provider_id") == 8
+            for provider in providers
+        ):
+            return True
+    return False
+
+
+def _get_movie_details(movie_id, api_key):
+    details = _request_json(
+        "/movie/{}".format(movie_id),
+        {"language": LANGUAGE},
+        api_key,
+    )
+    return _movie_record(details, 1)
+
+
+def find_movie_by_title(title, api_key, correction_id=None):
+    if correction_id is not None:
+        return _get_movie_details(correction_id, api_key)
+
+    candidates = _search_movie_candidates(title, api_key)
+    if len(candidates) == 1:
+        selected = candidates[0]
+    elif len(candidates) > 1:
+        available = [
+            candidate
+            for candidate in candidates
+            if _is_available_on_netflix_in_bolivia(candidate["id"], api_key)
+        ]
+        if len(available) != 1:
+            return None
+        selected = available[0]
+    else:
+        return None
+
+    return _get_movie_details(selected["id"], api_key)
 
 
 def get_weekly_platform_data(api_key, platform_names, on_missing=None):

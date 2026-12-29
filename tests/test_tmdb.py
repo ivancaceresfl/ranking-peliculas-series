@@ -51,14 +51,13 @@ def test_discover_uses_bolivia_subscription_filter_and_limits_to_ten():
 
 
 def test_main_generates_json_with_agreed_schema_and_uses_mocked_api(tmp_path):
-    provider_response = {
-        "results": [{"provider_id": 8, "provider_name": "Netflix"}]
-    }
-    discover_response = {"results": [sample_movie(55)]}
     with patch(
-        "tmdb._request_json",
-        side_effect=[provider_response, discover_response],
-    ) as request:
+        "main.get_netflix_weekly_top10",
+        return_value=("2026-12-20", [{"posicion": 1, "titulo": "Example Film"}]),
+    ), patch("main.get_weekly_platform_data", return_value=([], [])), patch(
+        "main.find_movie_by_title",
+        return_value=tmdb._movie_record(sample_movie(55), 1),
+    ):
         output_path = tmp_path / "semana.json"
         main.generar_semana("fake-key", output_path, ["Netflix"])
 
@@ -70,6 +69,8 @@ def test_main_generates_json_with_agreed_schema_and_uses_mocked_api(tmp_path):
         {
             "id": 8,
             "nombre": "Netflix",
+            "fuente": "netflix",
+            "fecha_semana": "2026-12-20",
             "peliculas": [
                 {
                     "posicion": 1,
@@ -83,23 +84,12 @@ def test_main_generates_json_with_agreed_schema_and_uses_mocked_api(tmp_path):
             ],
         }
     ]
-    assert request.call_count == 2
-    assert request.call_args_list[0].args[1]["watch_region"] == "BO"
-    assert request.call_args_list[1].args[1]["watch_region"] == "BO"
-    assert (
-        request.call_args_list[1].args[1]["with_watch_monetization_types"]
-        == "flatrate"
-    )
 
 
 def test_empty_results_write_empty_platform_movie_list(tmp_path):
     with patch(
-        "tmdb._request_json",
-        side_effect=[
-            {"results": [{"provider_id": 8, "provider_name": "Netflix"}]},
-            {"results": []},
-        ],
-    ):
+        "main.get_netflix_weekly_top10", return_value=("2026-12-20", [])
+    ), patch("main.get_weekly_platform_data", return_value=([], [])):
         output_path = tmp_path / "semana.json"
         main.generar_semana("fake-key", output_path, ["Netflix"])
 
@@ -109,11 +99,10 @@ def test_empty_results_write_empty_platform_movie_list(tmp_path):
 
 def test_incomplete_movie_fields_use_empty_values(tmp_path):
     with patch(
-        "tmdb._request_json",
-        side_effect=[
-            {"results": [{"provider_id": 8, "provider_name": "Netflix"}]},
-            {"results": [{"id": 77}]},
-        ],
+        "main.get_netflix_weekly_top10",
+        return_value=("2026-12-20", [{"posicion": 1, "titulo": "Unknown"}]),
+    ), patch("main.get_weekly_platform_data", return_value=([], [])), patch(
+        "main.find_movie_by_title", return_value=None
     ):
         output_path = tmp_path / "semana.json"
         main.generar_semana("fake-key", output_path, ["Netflix"])
@@ -123,8 +112,8 @@ def test_incomplete_movie_fields_use_empty_values(tmp_path):
     ][0]
     assert movie == {
         "posicion": 1,
-        "tmdb_id": 77,
-        "titulo": "",
+        "tmdb_id": None,
+        "titulo": "Unknown",
         "sinopsis": "",
         "poster": "",
         "fecha_estreno": "",
@@ -137,7 +126,10 @@ def test_api_error_does_not_overwrite_existing_json(tmp_path):
     previous_contents = '{"previous": true}\n'
     output_path.write_text(previous_contents, encoding="utf-8")
 
-    with patch("tmdb._request_json", side_effect=tmdb.TMDBError("API error")):
+    with patch(
+        "main.get_netflix_weekly_top10",
+        side_effect=tmdb.TMDBError("API error"),
+    ):
         with pytest.raises(tmdb.TMDBError):
             main.generar_semana("fake-key", output_path, ["Netflix"])
 
